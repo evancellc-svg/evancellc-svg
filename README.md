@@ -11,6 +11,7 @@ projects that solve a real problem, with the code to prove it.
 - [options-math](https://github.com/evancellc-svg/options-math) — Pure-Python options math: Black-Scholes, Greeks, and spread P&L. Educational only.
 - [edgar-form4-parser](https://github.com/evancellc-svg/edgar-form4-parser) — Thin SEC EDGAR Form 4 parser. Public data only.
 - [marketscope](https://github.com/evancellc-svg/marketscope) — Educational market-scanner demo: RSI(2)/SMA pullback rule, structured idea cards, in-sample vs out-of-sample backtest.
+- [content-creator-demo](https://github.com/evancellc-svg/content-creator-demo) — Programmatic short-form video generation with Remotion: code-drawn compositions, data-driven charts, and pre-render quality gates.
 
 ## What I'm building
 
